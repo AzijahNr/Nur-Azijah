@@ -1,0 +1,102 @@
+/* ===== SWEET BAKERY - style.css (dipakai semua halaman) ===== */
+
+/* 1. Variabel warna: ubah di sini untuk mengganti tema */
+:root{
+  --cream:#fff8ef; --white:#fff; --purple:#ebb2f7; --purple-dark:#a95fc0;
+  --purple-soft:#f1eafc; --brown:#8b6a4f; --brown-dark:#4a362a;
+  --shadow:0 10px 30px rgba(122,95,192,.15); --radius:20px;
+}
+
+/* 2. Reset dan dasar */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--brown-dark);line-height:1.7}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif}
+h2{font-size:2rem;margin-bottom:.6rem}
+.container{width:min(1100px,92%);margin:auto}
+.center{text-align:center}
+.narrow{max-width:640px;margin:0 auto}
+.section{padding:70px 0}
+.lead{color:var(--brown);font-size:1.05rem;margin-bottom:1.4rem}
+
+/* 3. Header dan navigasi */
+.site-header{position:sticky;top:0;z-index:10;background:rgba(255,248,239,.92);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(0,0,0,.05)}
+.nav-wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:8px}
+.logo{font-size:1.6rem;font-weight:700;color:var(--brown-dark)}
+.logo span{color:var(--purple-dark)}
+.nav{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+.nav a{padding:8px 16px;border-radius:30px;font-size:.95rem;transition:.3s}
+.nav a:hover,.nav a.active{background:var(--purple);color:var(--white)}
+
+/* 4. Tombol */
+.btn{display:inline-block;background:var(--purple-dark);color:var(--white);padding:13px 30px;border-radius:40px;border:0;font:500 1rem 'Poppins',sans-serif;cursor:pointer;box-shadow:var(--shadow);transition:.3s}
+.btn:hover{transform:translateY(-3px);background:var(--brown)}
+.btn-outline{background:transparent;color:var(--purple-dark);border:2px solid var(--purple-dark);box-shadow:none;margin-left:8px}
+.btn-small{padding:7px 18px;font-size:.85rem}
+
+/* 5. Hero (banner Home) */
+.hero{background:linear-gradient(135deg,var(--purple-soft),var(--cream));padding:70px 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.eyebrow{color:var(--purple-dark);letter-spacing:3px;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:3rem;line-height:1.2;margin:10px 0 16px}
+.hero h1 em{color:var(--purple-dark)}
+.hero-img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* 6. Fitur di Home */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.feature{background:var(--white);padding:30px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature span{font-size:2.2rem}
+
+/* 7. Judul halaman */
+.page-title{text-align:center;padding:60px 5%;background:var(--purple-soft)}
+.page-title h1{font-size:2.6rem}
+.page-title p{color:var(--brown)}
+
+/* 8. Kartu produk (Menu) */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{position:relative;background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card-body{padding:20px}
+.card-body p{font-size:.9rem;color:var(--brown)}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.price{font-weight:600;color:var(--purple-dark);font-size:1.15rem}
+.badge{position:absolute;top:14px;left:14px;background:var(--brown);color:var(--white);padding:4px 14px;border-radius:30px;font-size:.78rem;z-index:2}
+
+/* 9. Produk unggulan (Best Seller) */
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--white);padding:40px;border-radius:30px;box-shadow:var(--shadow)}
+.showcase-img{position:relative}
+.showcase-img img{border-radius:var(--radius)}
+.badge-big{font-size:.95rem;padding:7px 20px;background:var(--purple-dark)}
+.price-big{font-size:2rem}
+.price-big small{font-size:.9rem;color:var(--brown);font-weight:400}
+.ticks{list-style:none;margin-bottom:1.6rem}
+.ticks li::before{content:"\2713";color:var(--purple-dark);margin-right:10px;font-weight:700}
+
+/* 10. About dan Contact */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.two-col h2:not(:first-child){margin-top:1.6rem}
+.panel{background:var(--white);padding:34px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.panel .btn{margin-top:14px}
+.form{display:grid;gap:14px}
+.form input,.form textarea{padding:14px 18px;border:2px solid var(--purple-soft);border-radius:14px;font:inherit;background:var(--white)}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--purple)}
+
+/* 11. Footer */
+.site-footer{background:var(--brown-dark);color:var(--cream);text-align:center;padding:40px 5%;margin-top:30px}
+.site-footer .logo{color:var(--white);margin-bottom:8px}
+.site-footer .logo span{color:var(--purple)}
+.copy{font-size:.8rem;opacity:.7;margin-top:8px}
+
+/* 12. Responsif: tablet dan HP */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.showcase,.two-col{grid-template-columns:1fr}
+  .hero h1{font-size:2.3rem}
+}
+@media(max-width:600px){
+  .grid,.features{grid-template-columns:1fr}
+  .nav-wrap{justify-content:center}
+  .showcase{padding:22px}
+  .btn-outline{margin:10px 0 0}
+}

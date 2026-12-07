@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- agar responsif di HP -->
+  <title>Sweet Bakery | Toko Roti dan Kue</title>
+ <link rel="stylesheet" href="css/style.css"> <!-- CSS eksternal -->
+</head>
+<body>
+  <!-- ===== HEADER & NAVIGASI (link menuju bagian di halaman yang sama lewat id) ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">&#127856; Sweet <span>Bakery</span></a>
+      <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== HOME: banner utama ===== -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Freshly baked every day</p>
+        <h1>Manisnya Hari Dimulai dari <em>Sweet Bakery</em></h1>
+        <p class="lead">Roti dan kue buatan tangan dengan bahan pilihan, dipanggang segar setiap pagi. Cobalah Blueberry Cheese Cake, favorit semua pelanggan kami.</p>
+        <a href="#contact" class="btn">Order Now</a>
+      </div>
+      <img src="images/sweet bakery.jpeg" alt="Blueberry Cheese Cake" class="hero-img">
+    </div>
+  </section>
+
+  <!-- ===== MENU: daftar produk ===== -->
+  <section id="menu">
+    <div class="page-title"><h1>Menu Kami</h1><p>Pilihan roti dan kue favorit, siap menemani harimu.</p></div>
+    <div class="section container">
+      <div class="grid">
+        <article class="card"><span class="badge">Best Seller</span>
+          <img src="images/blueberry cheese cake.jpeg" alt="Blueberry Cheese Cake">
+          <div class="card-body"><h3>Blueberry Cheese Cake</h3><p>Cheesecake lembut dengan saus blueberry segar.</p>
+          <div class="card-foot"><span class="price">Rp 35.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+        <article class="card">
+          <img src="images/chocolate lava.jpeg" alt="Chocolate Lava Cake">
+          <div class="card-body"><h3>Chocolate Lava Cake</h3><p>Cokelat pekat dengan isian lumer hangat.</p>
+          <div class="card-foot"><span class="price">Rp 30.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+        <article class="card">
+          <img src="images/strawberry short cake.jpeg" alt="Strawberry Shortcake">
+          <div class="card-body"><h3>Strawberry Shortcake</h3><p>Sponge ringan, krim vanila, dan stroberi.</p>
+          <div class="card-foot"><span class="price">Rp 30.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+        <article class="card">
+          <img src="images/butter croisant.jpeg" alt="Butter Croissant">
+          <div class="card-body"><h3>Butter Croissant</h3><p>Berlapis, renyah, dan harum mentega.</p>
+          <div class="card-foot"><span class="price">Rp 22.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+        <article class="card">
+          <img src="images/cinnamon roll.jpeg" alt="Cinnamon Roll">
+          <div class="card-body"><h3>Cinnamon Roll</h3><p>Roti empuk berbalut kayu manis dan glaze.</p>
+          <div class="card-foot"><span class="price">Rp 25.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+        <article class="card">
+          <img src="images/sourdough loaf.jpeg" alt="Sourdough Loaf">
+          <div class="card-body"><h3>Sourdough Loaf</h3><p>Roti fermentasi alami dengan kulit renyah.</p>
+          <div class="card-foot"><span class="price">Rp 45.000</span><a href="#contact" class="btn btn-small">Order</a></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="page-title"><h1>Order &amp; Contact</h1><p>Pesan kue favoritmu atau kunjungi toko kami.</p></div>
+    <div class="section container two-col">
+      <div class="panel">
+        <h2>Informasi Toko</h2>
+        <p>&#128231; HomeSweetHome@sweetbakery.id</p>
+        <p>&#128339; Setiap hari, 07.00 - 20.00</p>
+        <br>
+        <p>"Setiap gigitan punya cerita manisnya sendiri, 
+          karena setiap hari pantas dirayakan dengan sesuatu yang manis."</p>
+          <p>Baked with love, served like home.</p>
+      </div>
+      <div>
+        <h2>Kirim Pesan</h2>
+        <!-- Formulir hanya tampilan (statis, tanpa backend) -->
+        <form class="form" action="#">
+          <input type="text" placeholder="Nama kamu"><input type="email" placeholder="Email">
+          <textarea rows="4" placeholder="Pesanmu"></textarea>
+          <button type="button" class="btn">Kirim</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="logo">Sweet <span>Bakery</span></p>
+    <p> Buka setiap hari 07.00 - 20.00</p>
+    <p class="copy">&copy; 2026 Sweet Bakery. Dibuat dengan cinta dan mentega.</p>
+  </footer>
+</body>
+</html>
